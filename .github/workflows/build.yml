@@ -20,7 +20,7 @@ jobs:
           echo "objc syntax pass"
   ios:
     needs: check
-    runs-on: macos-13
+    runs-on: macos-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
